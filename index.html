@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ritik Maisuria, élève ingénieur en informatique</title>
+<meta name="description" content="Portfolio de Ritik Maisuria, élève ingénieur à l'ESIEA et chef de projet IT en alternance. Recherche un CDI à partir de septembre 2027.">
+<style>
+:root{--ink:#1d2738;--navy:#1f2a3d;--soft:#566176;--line:#d5dbe4;--bg:#f6f8fa;--blue:#0b6fa4;--sky:#7fd0f5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+header{background:var(--navy);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;padding:22px 0}
+nav a{color:#d6e0ee;text-decoration:none;padding:4px 0}
+nav a:hover{color:#fff;text-decoration:underline}
+nav a:first-child{margin-right:auto;color:#fff;font-weight:650}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:48px 0 72px}
+h1{font-size:clamp(2.3rem,5.4vw,4rem);font-weight:700}
+.hero .lead{margin-top:20px;font-size:1.18rem;color:#d6e0ee;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid #6b7b94;background:transparent;color:#fff}
+.btn:hover{border-color:#fff}
+.btn.main{background:#fff;border-color:#fff;color:var(--navy)}
+.btn.main:hover{background:#dff2fc}
+figure{margin:0;text-align:center}
+canvas{width:min(340px,78vw);aspect-ratio:1;display:block;margin:0 auto 14px}
+figcaption{font-size:.88rem;color:#b9c6d8;max-width:30em;margin:0 auto 12px}
+figure .btn{padding:7px 15px;font-size:.92rem}
+section{padding:76px 0 0}
+h2{font-size:clamp(1.6rem,3vw,2.15rem);margin-bottom:28px}
+.project{display:grid;grid-template-columns:1fr 2fr;gap:12px 48px;padding:30px 0;border-top:1px solid var(--line)}
+.project h3{font-size:1.3rem}
+.meta{color:var(--soft);font-size:.95rem;margin-top:6px}
+.project ul{padding-left:1.1em;margin-top:12px}
+.project li{margin-top:5px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.skills h3,.job h3{font-size:1.1rem;margin-bottom:8px}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--soft);font-weight:600}
+footer{background:var(--navy);color:#fff;margin-top:88px;padding:60px 0}
+footer h2{margin-bottom:12px}
+footer p{color:#d6e0ee;max-width:38em}
+@media(max-width:760px){
+ .hero{grid-template-columns:1fr;padding:24px 0 52px}
+ nav a:first-child{width:100%}
+ .project,.skills,.jobs{grid-template-columns:1fr}
+ section{padding-top:58px}
+ thead{display:none}
+ tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ td{display:block;padding:0;border:0}
+ td:first-child{font-weight:600}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav aria-label="Navigation principale">
+   <a href="#top" id="top">Ritik Maisuria</a>
+   <a href="#projets">Projets</a>
+   <a href="#experience">Expérience</a>
+   <a href="#certifications">Certifications</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1>Je pilote des projets IT, et je sais les coder.</h1>
+    <p class="lead">Élève ingénieur à l'ESIEA et chef de projet IT en alternance chez 3V Hotels, je cherche un CDI en informatique à partir de septembre 2027.</p>
+    <div class="actions">
+     <a class="btn main" href="mailto:ritik.maisuria0305@gmail.com">M'écrire</a>
+     <a class="btn" href="#projets">Voir mes projets</a>
+    </div>
+   </div>
+   <figure>
+    <canvas id="planet" width="340" height="340" role="img" aria-label="Planète générée aléatoirement, avec océans, terres, montagnes et pôles glacés"></canvas>
+    <figcaption>Planète dessinée en direct par cette page, clin d'œil à mon générateur en Python.</figcaption>
+    <button class="btn" id="again" type="button">Générer une autre planète</button>
+   </figure>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+ <section id="projets">
+  <h2>Projets</h2>
+
+  <article class="project">
+   <div><h3>Générateur de planètes procédurales</h3><p class="meta">Python, mai 2024</p></div>
+   <div>
+    <p>Un pipeline modulaire qui simule une planète, de son relief jusqu'à ses biomes.</p>
+    <ul><li>Simulation de la topographie, du climat et des biomes</li><li>Visualisation 3D interactive</li><li>Utilisation de l'API de la NASA</li></ul>
+   </div>
+  </article>
+
+  <article class="project">
+   <div><h3>Réservation d'événements et de salles</h3><p class="meta">Java 17, PostgreSQL, décembre 2025</p></div>
+   <div>
+    <p>Une application pour publier des événements et des salles, puis gérer utilisateurs, disponibilités et réservations.</p>
+    <ul><li>Architecture MVC en couches, avec injection de dépendances</li><li>Stockage en mémoire ou PostgreSQL, sans changer le code métier</li><li>Validation des saisies et règles métier</li></ul>
+   </div>
+  </article>
+
+  <article class="project">
+   <div><h3>Réservation d'hôtels et de chambres</h3><p class="meta">Java, janvier 2026</p></div>
+   <div><p>Une plateforme qui réunit la recherche, les disponibilités, la tarification et la gestion des réservations.</p></div>
+  </article>
+
+  <article class="project">
+   <div><h3>Chronométrage d'une caisse à savon</h3><p class="meta">Système embarqué, projet PST, septembre 2023</p></div>
+   <div><p>Un boîtier embarqué qui mesure la vitesse et le temps de course en temps réel, et transmet les données pour les afficher dans le live de l'événement.</p></div>
+  </article>
+
+  <article class="project">
+   <div><h3>Simulation d'une ruche</h3><p class="meta">Langage C, décembre 2023</p></div>
+   <div><p>La vie d'une ruche, avec ses reines et ses ouvrières, modélisée avec des tableaux, listes chaînées, files et arbres binaires.</p></div>
+  </article>
+ </section>
+
+ <section id="experience">
+  <h2>Expérience et formation</h2>
+  <div class="jobs">
+   <div class="job"><h3>Chef de projet IT, 3V Hotels</h3><p>Pilotage de projets IT multi-sites : analyse des besoins, coordination des prestataires, suivi des déploiements et des incidents. Gestion du réseau, du Wi-Fi, de la fibre et de la télécom.</p><p class="meta">Alternance, 2025-2027</p></div>
+   <div class="job"><h3>Commercial événementiel, Naylan</h3><p>Prospection et gestion de clients B2B pour une salle de réception, de l'analyse du besoin au suivi de l'événement.</p><p class="meta">2024-2026</p></div>
+   <div class="job"><h3>ESIEA, cycle ingénieur</h3><p>École d'ingénieurs en informatique accréditée CTI, majeure Software Engineer.</p><p class="meta">Ivry-sur-Seine, 2022-2027</p></div>
+   <div class="job"><h3>San Diego State University</h3><p>Semestre international : structures de données et architecture des ordinateurs.</p><p class="meta">États-Unis, 2024</p></div>
+  </div>
+ </section>
+
+ <section id="competences">
+  <h2>Compétences</h2>
+  <div class="skills">
+   <div><h3>Gestion de projet</h3><p>Analyse des besoins, Agile, Scrum, Design Sprint, coordination de prestataires</p></div>
+   <div><h3>Développement</h3><p>Python, Java, SQL, C, C++, R, Bash, React, Redux, Bootstrap, Git, Linux</p></div>
+   <div><h3>Langues</h3><p>Français (langue maternelle), anglais (TOEIC 820), espagnol (B1), hindi et gujarati (B1)</p></div>
+  </div>
+ </section>
+
+ <section id="certifications">
+  <h2>Certifications et badges</h2>
+  <table>
+   <thead><tr><th scope="col">Intitulé</th><th scope="col">Organisme</th><th scope="col">Date</th></tr></thead>
+   <tbody>
+    <tr><td>Data Fundamentals</td><td>IBM SkillsBuild</td><td>Décembre 2026</td></tr>
+    <tr><td>AWS Academy Graduate - Cloud Foundations (Training Badge)</td><td>Amazon Web Services</td><td>Octobre 2026</td></tr>
+    <tr><td>AWS Cloud Quest: Generative AI Practitioner (Training Badge)</td><td>Amazon Web Services</td><td>Octobre 2026</td></tr>
+    <tr><td>Front End Development Libraries</td><td>freeCodeCamp</td><td>2026</td></tr>
+   </tbody>
+  </table>
+  <p style="margin-top:18px"><a href="https://www.credly.com/users/ritik-maisuria">Vérifier mes badges AWS sur Credly</a></p>
+ </section>
+</main>
+
+<footer id="contact">
+ <div class="wrap">
+  <h2>Un poste à partir de septembre 2027 ?</h2>
+  <p>Écrivez-moi, je vous envoie mon CV et je réponds à vos questions.</p>
+  <div class="actions">
+   <a class="btn main" href="mailto:ritik.maisuria0305@gmail.com">ritik.maisuria0305@gmail.com</a>
+   <a class="btn" href="https://www.linkedin.com/in/ritik-maisuria-7a0330274/">LinkedIn</a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(() => {
+  const cv = document.getElementById('planet'), ctx = cv.getContext('2d');
+  const S = cv.width, R = S / 2 - 4, W = 512, H = 256;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let tex, seed, angle = 0;
+  const hash = (x, y, z) => {
+    let h = Math.imul(x, 374761393) ^ Math.imul(y, 668265263) ^ Math.imul(z, 2147483647) ^ seed;
+    h = Math.imul(h ^ (h >>> 13), 1274126177);
+    return ((h ^ (h >>> 16)) >>> 0) / 4294967295;
+  };
+  const mix = (a, b, t) => a + (b - a) * t, ease = t => t * t * (3 - 2 * t);
+  function noise(x, y, z) {
+    const i = Math.floor(x), j = Math.floor(y), k = Math.floor(z);
+    const u = ease(x - i), v = ease(y - j), w = ease(z - k);
+    const edge = (b, c) => mix(hash(i, b, c), hash(i + 1, b, c), u);
+    return mix(mix(edge(j, k), edge(j + 1, k), v), mix(edge(j, k + 1), edge(j + 1, k + 1), v), w);
+  }
+  function height(x, y, z) {
+    let sum = 0, amp = .5, f = 2;
+    for (let o = 0; o < 5; o++) { sum += amp * noise(x * f + 9, y * f + 9, z * f + 9); amp /= 2; f *= 2; }
+    return sum;
+  }
+  function biome(h, lat) {
+    if (lat + (h - .5) * .6 > .86) return [236, 244, 250];
+    if (h < .44) return [22, 74, 124];
+    if (h < .49) return [40, 118, 168];
+    if (h < .505) return [214, 198, 150];
+    if (h < .6) return lat + (h - .5) * 2.5 < .36 ? [178, 160, 98] : [82, 138, 86];
+    if (h < .67) return [104, 98, 84];
+    return [226, 230, 234];
+  }
+  function generate() {
+    seed = Math.random() * 2 ** 31 | 0;
+    tex = new Uint8Array(W * H * 3);
+    for (let y = 0; y < H; y++) {
+      const la = (y / (H - 1) - .5) * Math.PI;
+      for (let x = 0; x < W; x++) {
+        const lo = x / W * 2 * Math.PI;
+        const h = height(Math.cos(la) * Math.cos(lo), Math.sin(la), Math.cos(la) * Math.sin(lo));
+        tex.set(biome(h, Math.abs(Math.sin(la))), (y * W + x) * 3);
+      }
+    }
+  }
+  // Correspondance pixel -> latitude/longitude calculée une seule fois
+  const px = [];
+  for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
+    const nx = (x - S / 2) / R, ny = (y - S / 2) / R, d = nx * nx + ny * ny;
+    if (d > 1) continue;
+    const nz = Math.sqrt(1 - d);
+    px.push([(y * S + x) * 4,
+      Math.round((Math.asin(ny) / Math.PI + .5) * (H - 1)),
+      Math.atan2(nx, nz) / (2 * Math.PI) * W,
+      .16 + .95 * Math.max(0, -.5 * nx - .4 * ny + .77 * nz),
+      Math.min(1, (1 - Math.sqrt(d)) * R)]);
+  }
+  const img = ctx.createImageData(S, S);
+  function draw() {
+    for (const [i, row, lon, light, alpha] of px) {
+      const t = (row * W + ((Math.floor(lon + angle) % W) + W) % W) * 3;
+      img.data[i] = tex[t] * light; img.data[i + 1] = tex[t + 1] * light;
+      img.data[i + 2] = tex[t + 2] * light; img.data[i + 3] = alpha * 255;
+    }
+    ctx.putImageData(img, 0, 0);
+  }
+  let last = 0;
+  function loop(t) {
+    if (t - last > 40) { angle += .5; last = t; draw(); }
+    requestAnimationFrame(loop);
+  }
+  generate(); draw();
+  if (!still) requestAnimationFrame(loop);
+  document.getElementById('again').addEventListener('click', () => { generate(); draw(); });
+})();
+</script>
+</body>
+</html>
