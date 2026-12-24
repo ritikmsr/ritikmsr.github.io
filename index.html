@@ -48,10 +48,14 @@ th{font-size:.92rem;color:var(--soft);font-weight:600}
 footer{background:var(--navy);color:#fff;margin-top:88px;padding:60px 0}
 footer h2{margin-bottom:12px}
 footer p{color:#d6e0ee;max-width:38em}
+.contact{display:flex;align-items:center;gap:40px}
+.contact img{width:168px;height:168px;border-radius:50%;flex:none}
 @media(max-width:760px){
  .hero{grid-template-columns:1fr;padding:24px 0 52px}
  nav a:first-child{width:100%}
  .project,.skills,.jobs{grid-template-columns:1fr}
+ .contact{flex-direction:column;align-items:flex-start;gap:24px}
+ .contact img{width:120px;height:120px}
  section{padding-top:58px}
  thead{display:none}
  tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -161,12 +165,15 @@ footer p{color:#d6e0ee;max-width:38em}
 </main>
 
 <footer id="contact">
- <div class="wrap">
+ <div class="wrap contact">
+  <img src="photo.jpg" alt="Ritik Maisuria" width="500" height="500" loading="lazy">
+  <div>
   <h2>Un poste à partir de septembre 2027 ?</h2>
   <p>Écrivez-moi, je vous envoie mon CV et je réponds à vos questions.</p>
   <div class="actions">
    <a class="btn main" href="mailto:ritik.maisuria0305@gmail.com">ritik.maisuria0305@gmail.com</a>
    <a class="btn" href="https://www.linkedin.com/in/ritik-maisuria-7a0330274/">LinkedIn</a>
+  </div>
   </div>
  </div>
 </footer>
